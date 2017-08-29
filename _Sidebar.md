@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home]
+* [Home](https://github.com/SkylerRankin/Sola/wiki)
 
 **Features**
 
