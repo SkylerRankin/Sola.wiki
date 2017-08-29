@@ -1,3 +1,3 @@
 ## Welcome to the Sola wiki!
 
-Sola is a Javascript framework for 2 dimensional canvas games, taking a minimalist approach to game dev. This repository holds both the individual files for customization/understanding as well as a minimized file for a more "black box" approach. I hope you enjoy!
+Sola is a Javascript framework for 2 dimensional canvas games, taking a minimalist approach to game dev. This repository holds both the individual files for customization/understanding as well as a minimized file for a more "black box" approach. With this framework, a small concept can quickly manifest into a fully realized, cross-platform, professional looking video-game. While only the basic necessities are provided here, additional functionality is easily added as you see fit and only limited to your imagination. I hope you enjoy!
