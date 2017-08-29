@@ -4,7 +4,7 @@
 
 **Features**
 
-* [Timing]
+* [Timing](https://github.com/SkylerRankin/Sola/wiki/Timing)
 
 **Tutorials**
 
